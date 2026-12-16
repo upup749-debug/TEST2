@@ -1,0 +1,11 @@
+# build results
+output/
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+# drawings / generated PDFs never belong in the repo
+*.dwg
+*.dxf
+*.pdf

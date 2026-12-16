@@ -1,0 +1,10 @@
+# Python 3.12 (64-bit). ezdxf reads the DXF that AutoCAD exports (frame detection,
+# drawing numbers); PyMuPDF merges the plotted pages. fonttools/numpy/pyparsing/
+# typing_extensions are ezdxf's own dependencies, pinned for reproducible builds.
+ezdxf==1.4.5
+pymupdf==2.2
+fonttools==4.69.1
+numpy==2.5.5
+pyparsing==3.3.3
+typing_extensions==4.16.0
+pyinstaller==6.22.3
